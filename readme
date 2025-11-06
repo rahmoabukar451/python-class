@@ -1,0 +1,253 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+STRING METHOD
+
+
+task on slide 27
+1. strip() use to remove white space ---> name= "  rahmo." remove both side
+2. lstrip() remove white spaces from the left side
+3 rstrip() remove white spaces from the right side
+4. title() capitalize the first character  of a string
+5. index() find index of characters in a string
+6. find() find a character from 
+7 count() count the appearances of a character in a string
+8 endswith()/startswirth()determine whether a string beging with a character or character
+9 isupper() $ islower
+10.split()-split a string using a specific character
+11. ***join()**
+12. replace()replace a character or characters from  astring wirh
+    another character or characters
+ 13. formated strings - enable you to include variable name in string
+    data ----> f-string--> uses f $ curly braces{}
+14. task on slide 27 --> 
+
+
+
+INTERGER $ FLOAT OPERATIONS
+1. ADDITION- +
+2. SUBTRACTION--> -
+3. DIVISION -->/
+4. MULTIBLICATION -> *
+5. EXPONETIAL - PIOWER -->**
+6. MODULUS --> % --> REMAINDER AFTER A DIVISION
+7. FLOOR ---> //---> round a number to the nearest whole number
+
+task : slide 30
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2. removing item from list
+**remove()- remove an item by value
+** pop()- by default it remove the last item from the list
+    - removes an item at a specified index - pass the index
+**clear() - emties the list- remove everything from the list
+
+
+
+task
+1court()
+2index()
+
+
+
+
+
+
+
+
+***tuples**
+-A data structure used to hold multible value that cant be changed or remove
+- represented using norml bracket()
+
+**properties of tuples**
+1. they are ordered- uses index to access/order item
+2. they are immutable- values cant be change
+3. it can hold multible values of any type
+
+**task**
+1. how to update a tuples?- adding/removing/changing item in tuple
+    --> convert tuples to list to manipulate then convert back to tuple
+2. slide.38
+
+**sets**
+--A COLLECTION of unique, unodered items
+--represented using curly braces-{}
+        **properties of sets**
+1. they are odered--dont have indexing
+2. their value are unique -no duplicate value
+3. they are mutable-can be changed
+
+    **set operation**
+1. access item in a set
+    --use in -confimes whether value is in set
+    -convert it into list
+2. adding item in a set
+    -add a single item-add()
+    -add multible item - update()- uses a list
+3. removing items from a set
+    --remove()- pass the item to be remove - if item doest exist
+        it throw an error
+    --discard()-pass item to be removed-> if item doest exist no
+            eroor
+    --clear()- emties the set
+
+**dictionary**
+--A collection of key-value pairs
+--Represanted using {}
+--*key* - what we use to access value
+--*value*- actual data being stored- attached to a key
+    -accesssd using keys
+    --- key value pair are comma-separated
+**keys**
+1. they are used to access value in a dictionary
+2. they are immutable
+3. they must be strings
+4. they are unique and case sensitive
+--- "names" $ "names" ---> 2difrent keys
+---no duplicate keys----
+    **values**
+1. accessed using keys
+2. can be of any data type
+
+    **dict method**
+1. accessing value in dictionary-values are accessed using keys
+    --use bracket notation -- my-dict["keys"]
+    --use get()method
+    **diffrence between the two above**
+
+2. adding or updating entries
+    -add a new key-value pair--- my dic['key]=value
+    -update multible key -- .update({...})
+3. removing item from a dict
+    --pop("key)-pass a key to remove specific value
+    --popitem()-remove the last inserted item
+    --clear()empties the dictonary
+4. .keys()-return all key in a list
+5. . value()-returns all value in list
+6. . item()- returns key-value pairs in a list of tuples
+
+    **diffrent between the two - bracket notation and get()**
+    **task**
+    1. slide 40 - follow the two link
+
+    2. slide 43-no 5$6
+
+    **string**
+    -slicing and stepping
+    slicing- talking a portion from the original string using indexing
+
+    print the following
+    1. "report.pdf"
+    2. "dark-mode-v2"
+    3. "postgres"
+    4. {"number":(1, 2, 3)}
+    5. copy user dictonary to another variable/dictonary using.copy()
+
+    
+
+    **conditionl statement**
+    - structures that henable a programe to make decisions 
+    - the programe gets to make a decision based on pre-set condition/rules
+    - what happen when condition is true?
+    - what happen when condition is not true?
+    - if statement
+    - syntax
+    if condition:
+        code to be excuted if condition is true or met
+    else:
+        what happen if condition is not met
+    if condition1
+    what happen when condition 1 is true
+    elif condition 2:
+    what happen condition 2 is true 
+    elif condition 3:
+    what happen when condition 3 is true
+    else
+    what happen when all condition are not met
+
+    e.g - school grading system
+    70 and above - A
+    60 - 69 -> B
+    50 - 59 -> c
+    40 - 49 -> D
+    0 - 40 -> E
+    write a programe to determine a student grade based on their mark
+    take  student mark as user input
+
+    **NESTED IF-STATEMENT**
+    if statement within another if statement
+
+    **task**
+    1. 
+
+
+
+
+
+    **loping**
+    - Aprograming structure that repeat a block of code multible times until a condition is met-also called iteration
+
+    why use loops?
+    1. avoid writting reptitive code
+    2. to process collection of data batter and faster-list,string,tupples
+    - when the condition is met , the loop stop / breaks
+
+    **types of loops**
+    1. for loop - litrates through
+
+
+    **task**
+    slide 59-if statement
+    slide 63 - loops
+    
+    
+
+
+
+
+
+
+
+
+    
